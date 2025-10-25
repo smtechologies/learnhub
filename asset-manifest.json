@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/learnhub/static/css/main.12bc3174.css",
+    "main.js": "/learnhub/static/js/main.80e1eea7.js",
+    "index.html": "/learnhub/index.html",
+    "main.12bc3174.css.map": "/learnhub/static/css/main.12bc3174.css.map",
+    "main.80e1eea7.js.map": "/learnhub/static/js/main.80e1eea7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12bc3174.css",
+    "static/js/main.80e1eea7.js"
+  ]
+}
